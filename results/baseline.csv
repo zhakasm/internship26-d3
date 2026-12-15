@@ -1,0 +1,17 @@
+task,model,metric,value,seed,dataset,scale
+D3,Bicubic,PSNR,28.5186081189212,42,Set14,2
+D3,Bicubic,PSNR,24.461869561895604,42,Set14,4
+D3,Bicubic,PSNR,31.78674916179067,42,Set5,2
+D3,Bicubic,PSNR,26.6938908203609,42,Set5,4
+D3,Bicubic,SSIM,0.8564537721385975,42,Set14,2
+D3,Bicubic,SSIM,0.6854499609573125,42,Set14,4
+D3,Bicubic,SSIM,0.9176021130042766,42,Set5,2
+D3,Bicubic,SSIM,0.7898054453266129,42,Set5,4
+D3,Bicubic,CPU_time_ms,3.2931681785157707,42,Set14,2
+D3,Bicubic,CPU_time_ms,2.7677871071318805,42,Set14,4
+D3,Bicubic,CPU_time_ms,1.7091849000735235,42,Set5,2
+D3,Bicubic,CPU_time_ms,1.4093713000420394,42,Set5,4
+D3,Bicubic,parameters,0.0,42,Set14,2
+D3,Bicubic,parameters,0.0,42,Set14,4
+D3,Bicubic,parameters,0.0,42,Set5,2
+D3,Bicubic,parameters,0.0,42,Set5,4

@@ -45,4 +45,9 @@ output:
   baseline: results/baseline.csv
   main_experiment: results/main_1.csv
   espcn_experiment: results/main_2.csv
-  comparison: results_v1.csv
+  comparison_v1: results_v1.csv
+  comparison: results_v2.csv
+  comparison_table: results/comparison_table_v2.csv
+  per_image: results/per_image_v2.csv
+  figures: figures
+  evaluation_notebook: notebooks/04_unified_evaluation.ipynb

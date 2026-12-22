@@ -27,9 +27,14 @@ metrics:
 training:
   optimizer: Adam
   learning_rate: 0.001
-  batch_size: 16
-  epochs: 20
+  epochs: 10
   loss: MSE
+
+  SRCNN:
+    batch_size: 32
+
+  ESPCN:
+    batch_size: 64
 
 evaluation:
   device: cpu
@@ -39,4 +44,5 @@ output:
   directory: results
   baseline: results/baseline.csv
   main_experiment: results/main_1.csv
-  comparison: results/results_v1.csv
+  espcn_experiment: results/main_2.csv
+  comparison: results_v1.csv

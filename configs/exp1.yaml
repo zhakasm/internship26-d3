@@ -1,0 +1,53 @@
+task_id: D3
+intern_id: I18
+
+experiment:
+  name: SRCNN_vs_ESPCN
+  seed: 42
+  scales: [2, 4]
+
+datasets:
+  training: DIV2K
+  training_images: 100
+  test:
+    - Set5
+    - Set14
+
+models:
+  - Bicubic
+  - SRCNN
+  - ESPCN
+
+metrics:
+  - PSNR
+  - SSIM
+  - CPU_time_ms
+  - parameters
+
+training:
+  optimizer: Adam
+  learning_rate: 0.001
+  epochs: 10
+  loss: MSE
+
+  SRCNN:
+    batch_size: 32
+
+  ESPCN:
+    batch_size: 64
+
+evaluation:
+  device: cpu
+  timing_repeats: 10
+
+output:
+  directory: results
+  baseline: results/baseline.csv
+  main_experiment: results/main_1.csv
+  espcn_experiment: results/main_2.csv
+  comparison_v1: results_v1.csv
+  comparison: results_v2.csv
+  comparison_table: results/comparison_table_v2.csv
+  per_image: results/per_image_v2.csv
+  figures: figures
+  evaluation_notebook: notebooks/04_unified_evaluation.ipynb
